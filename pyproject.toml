@@ -22,21 +22,28 @@ classifiers = [
 ]
 dependencies = [
     "aiohttp",
+    "asyncpg>=0.31.0",
     "configparser",
+    "fastapi>=0.120.2",
     "google-api-core>=2.0.0,<3.0.0",
     "google-genai>=1.0.0,<2.0.0",
     "json_repair",
     "nano-vectordb",
+    "neo4j>=6.0.2",
     "networkx",
     "numpy>=1.24.0,<2.0.0",
+    "ollama>=0.6.0",
     "pandas>=2.0.0,<2.4.0",
+    "pgvector>=0.4.2",
     "pipmaster",
+    "psycopg[binary]>=3.3.2",
     "pydantic",
     "pypinyin",
     "python-dotenv",
     "setuptools",
     "tenacity",
     "tiktoken",
+    "uvicorn>=0.38.0",
     "xlsxwriter>=3.1.0",
 ]
 
